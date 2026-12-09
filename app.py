@@ -20,12 +20,12 @@ BASE_DIR = Path(__file__).resolve().parent
 
 # Load the saved PHA classification pipeline
 classification_model = joblib.load(
-    BASE_DIR / "Models" / "Classification" / "best_pha_classification_model.pkl"
+    BASE_DIR / "models" / "classification" / "best_pha_classification_model.pkl"
 )
 
 # Load the saved asteroid diameter regression pipeline
 regression_model = joblib.load(
-    BASE_DIR / "Models" / "Regression" / "best_gb_pipeline.pkl"
+    BASE_DIR / "models" / "regression" / "best_gb_pipeline.pkl"
 )
 # Create a sidebar menu to select the machine learning task
 st.sidebar.header("Select Prediction")
